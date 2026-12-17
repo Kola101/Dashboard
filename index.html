@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Home Dashboard</title>
+  <meta name="claude:search" content="A dark smart-home dashboard running on demo data, with a night-time house illustration labelled with lock, garage, climate and Wi-Fi status. A side menu opens screens for doors, climate, lights, energy, family and a timeline, and tapping a lock or garage asks for confirmation. Similar to a Home Assistant or car-app style control panel.">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="A smart-home dashboard demo, inspired by NEOs Home Assistant Dashboard Kit.">
+  <!-- Material Design Icons: the same icon set the kit uses on every surface -->
+  <link rel="stylesheet" href="vendor/mdi/css/materialdesignicons.min.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+
+  <div class="layout">
+    <aside class="side">
+      <div id="header"></div>
+      <nav id="menu" class="menu" aria-label="Screens"></nav>
+      <div id="faces"></div>
+    </aside>
+    <main id="main" class="main"></main>
+  </div>
+
+  <p class="demo-badge">Demo data · not connected to a real home</p>
+
+  <!-- Confirm sheet (native <dialog>) -->
+  <dialog id="sheet" class="sheet">
+    <form method="dialog">
+      <div class="grabber"></div>
+      <h3 class="sheet-title"></h3>
+      <p class="sheet-detail muted"></p>
+      <div class="sheet-buttons">
+        <button value="cancel" class="btn">Cancel</button>
+        <button value="go" class="btn btn-primary" data-sheet="go"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

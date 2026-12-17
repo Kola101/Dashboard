@@ -1,0 +1,61 @@
+/*
+ * Design tokens — the ONLY place colors, sizes and radii are defined.
+ * Values follow the dark palette documented in NEOs Home Assistant Dashboard Kit
+ * (skills/design-language/references/tokens.md, MIT License).
+ * Rule from the kit: a screen that needs a new value adds a token here; it never types a hex.
+ */
+:root {
+  /* Core palette */
+  --bg: #161718;
+  --card: #212223;
+  --hair: #2C2C2C;
+  --text: #F3F3F3;
+  --muted: #8A8B8B;
+  --caps: #B4B5B6;
+  --accent: #3E6BE2;
+
+  /* Status (meaning) colors */
+  --ok: #01D780;
+  --ok-bg: #0F2A1E;
+  --warn: #F2B33D;
+  --warn-bg: #2A2214;
+  --danger: #FF3A3A;
+  --danger-bg: #2E1719;
+  --heat: #FF9F5A;
+  --cool: #3E6BE2;
+  --mode: #B48CF2;
+  --light-on: #FFD59A;
+  --light-on-bg: #2A2416;
+  --moving-person: #5B9CFF;
+
+  /* Night-surface fills (never outlines) */
+  --fill: rgba(255, 255, 255, 0.09);
+  --fill-on: rgba(255, 255, 255, 0.22);
+  --selected: rgba(255, 255, 255, 0.07);
+  --night-card: rgba(255, 255, 255, 0.05);
+  --switch-off: #3A3B3D;
+  --track: #34353B;
+  --rail: #45464C;
+  --sheet: #1E1F21;
+  --grabber: #3F3F42;
+
+  /* Chart series (never status) */
+  --series-1: #3987e5;
+  --series-2: #d95926;
+  --series-3: #199e70;
+
+  /* Radii */
+  --r-pill: 999px;
+  --r-card: 14px;
+  --r-small: 8px;
+  --r-sheet: 16px;
+
+  /* Spacing (the kit's "night margins") */
+  --edge: 26px;
+  --top: 50px;
+  --gap: 26px;
+  --menu: 300px;
+
+  /* Type */
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", Roboto, "Segoe UI", system-ui, sans-serif;
+}
